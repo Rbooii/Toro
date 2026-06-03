@@ -1,7 +1,6 @@
 "use client";
 
 import { useState, useRef, FormEvent, ChangeEvent, useEffect } from "react";
-import { format } from "date-fns";
 import { Camera, Settings, X, Loader2, Sparkles, Trash2, Flame, FlameKindling, Activity, Droplets, Target, User, Send, Edit3, MoreHorizontal } from "lucide-react";
 import { useDailyLog, LogEntry } from "@/lib/storage";
 
