@@ -1,0 +1,6 @@
+{
+  "name": "Toro",
+  "description": "Ultra-minimalist, AI-powered calorie tracking app inspired by modern Apple Health, Linear, and Notion interfaces.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
